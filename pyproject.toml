@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.13,<3.14"
 license = { text = "GPL-3.0-only" }
 authors = [{ name = "ldpltopy contributors" }]
-dependencies = ["typer==0.25.1"]
+dependencies = ["typer==0.26.5"]
 
 [project.scripts]
 ldpltopy = "ldpltopy.cli:app"

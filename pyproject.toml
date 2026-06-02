@@ -24,7 +24,7 @@ dev = [
   "pytest==9.0.3",
   "pytest-benchmark==5.2.3",
   "mypy==2.0.0",
-  "ruff==0.15.12",
+  "ruff==0.15.15",
 ]
 
 [tool.setuptools.packages.find]

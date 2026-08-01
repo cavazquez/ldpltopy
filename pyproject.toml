@@ -23,7 +23,7 @@ Documentation = "https://docs.ldpl-lang.org/"
 dev = [
   "pytest==9.0.3",
   "pytest-benchmark==5.2.3",
-  "mypy==2.0.0",
+  "mypy==2.3.0",
   "ruff==0.15.12",
 ]
 
